@@ -1,0 +1,5 @@
+export { GifEditor } from './GifEditor'
+export { GifToolbar } from './GifToolbar'
+export { GifFramePanel } from './GifFramePanel'
+export { GifPropertiesPanel } from './GifPropertiesPanel'
+export type { GifFrame, ExportFormat } from './GifEditor'
